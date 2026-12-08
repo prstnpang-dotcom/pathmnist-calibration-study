@@ -1,0 +1,5 @@
+"composition","mechanism","eta","budget","n","mean_difference","mcse"
+"balanced","rare_negative",0.08,128,300,0.00229237816433671,0.00227169394367192
+"imbalanced","rare_negative",0.08,128,300,-0.0207534039662448,0.00429937264565523
+"balanced","rare_positive",0.08,128,300,0.188576068613097,0.00467392435652982
+"imbalanced","rare_positive",0.08,128,300,0.139447127803002,0.00909920121101547

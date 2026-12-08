@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Coverage after transferring the frozen source thresholds without target labels.}\label{tab:transport}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+Cohort & Method & Overall & G1 & G2 & G3 & G4 & G5 & Size \\
+\midrule
+Source & FedCP & 90.20 & 92.27 & 93.28 & 90.97 & 92.25 & 87.24 & 0.929 \\
+ & GC 250 & 89.80 & 90.80 & 90.73 & 90.75 & 88.72 & 88.82 & 0.936 \\
+\midrule
+External & FedCP & 72.33 & 71.26 & 73.84 & 73.60 & 72.72 & 71.05 & 0.845 \\
+ & GC 250 & 68.23 & 61.67 & 63.79 & 65.11 & 62.99 & 75.90 & 0.807 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize Coverage is in percent; size is the mean number of classes per patch. Counts (overall, then G1--G5) are 3,001, 957, 982, 897, 993, 1,709 for the source and 7,180, 2,700, 2,190, 2,072, 2,086, 3,876 for the external cohort. Groups overlap.\end{minipage}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.57\textheight,keepaspectratio]{figures/transport.pdf}
+\caption{Source and external coverage by predicted-tissue group. The same fitted model, calibration scores and thresholds apply to both cohorts. Error bars are pointwise 95\% patch-bootstrap intervals, conditional on the fitted model; the horizontal line marks 90\%.}\label{fig:transport}
+\end{figure}

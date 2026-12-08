@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Conditional risk of a worst-group coverage shortfall in a fresh labeling draw.}\label{tab:risk}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Method & Events / 500 & Risk [95\% interval] & Mean gap & 90th pct. & Pooled gap \\
+\midrule
+Local CP & 271 & 54.2 [49.7, 58.6] & 2.72 & 5.40 & 2.52 \\
+B: common & 234 & 46.8 [42.4, 51.3] & 3.10 & 7.44 & 1.96 \\
+C: group-adjusted & 251 & 50.2 [45.7, 54.7] & 3.44 & 8.93 & 0.00 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize An event occurs when any group has coverage strictly below 88\%. Risk and its exact binomial Monte Carlo interval are in percent. Mean gap and its 90th percentile summarize the draw-specific worst-group shortfall (pp). Pooled gap first averages each group over the 500 draws, then takes the worst. The model, patch reserve and test set are fixed.\end{minipage}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.57\textheight,keepaspectratio]{figures/review.pdf}
+\caption{Error capture and calibration risk in the secondary analysis. Left: top-1 errors left outside the review queue per 1,000 test patches at equal review volume, averaged over 30 paired labeling draws (Table~\ref{tab:review}). Right: frequency of worst-group coverage below 88\% across 500 new draws; bars give exact 95\% Monte Carlo intervals. }\label{fig:review-risk}
+\end{figure}

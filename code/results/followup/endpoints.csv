@@ -1,0 +1,3 @@
+"review","hits","accepted_errors","auto_risk","captured","error_on_referrals","missed_per1000","break_even_time_multiplier","hypothetical_net_errors_removed_per1000","policy"
+0,0,1162,0.202298050139276,0,NA,202.298050139276,NA,0,"all_auto"
+1,1162,0,NA,1,0.202298050139276,0,1,121.953342618384,"all_review"

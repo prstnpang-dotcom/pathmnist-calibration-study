@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Sensitivity of the worst-group shortfall to a signed shift in atom 4.}\label{tab:mechanism}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Composition & Extra shift & B gap & C gap & Contrast & MCSE & Below 80\% \\
+\midrule
+Balanced & Common & 0.78 & 1.97 & -- & -- & 3.3 \\
+ & $+0.08$ & 25.35 & 7.68 & 18.86 & 0.47 & 29.7 \\
+ & $-0.08$ & 2.90 & 3.86 & 0.23 & 0.23 & 9.7 \\
+\midrule
+5\% in atom 4 & Common & 0.78 & 3.51 & -- & -- & 6.3 \\
+ & $+0.08$ & 37.31 & 26.09 & 13.94 & 0.91 & 76.7 \\
+ & $-0.08$ & 1.07 & 5.88 & -2.08 & 0.43 & 17.3 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize Each scenario uses 128 labels and 300 seeds. Gaps and contrasts are in pp. The contrast subtracts the common-shift B-minus-C gain from the signed-shift gain on the same seeds. MCSE is its Monte Carlo standard error. The last column is the percentage of draws with worst-group coverage below 80\% for C.\end{minipage}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.82\textheight,keepaspectratio]{figures/simulation.pdf}
+\caption{Simulated shortfall improvement (B minus C, in pp) under common, signed single-atom and multi-atom shifts. Rows vary label budget; columns vary atom composition. All panels share the same vertical scale. Nonzero-shift points are slightly offset horizontally for visibility. At zero shift the mechanisms share a common reference. Bars show $\pm 1.96$ Monte Carlo standard errors from 300 seeds per setting.}\label{fig:mechanism}
+\end{figure}

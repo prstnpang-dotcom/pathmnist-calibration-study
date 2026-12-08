@@ -1,0 +1,38 @@
+{
+  "replication.csv": {
+    "source": "audit/recomputed_full/table3_comparison.csv",
+    "sha256": "3032e1f3d6ca4923cd6cd6904b635a0901f71f5f1112171fb1fcc14abe59da20"
+  },
+  "budget.csv": {
+    "source": "extension/formal-v3-20261127/results/c_budget_summary.csv",
+    "sha256": "d312b30ae4c82885eae8e3a511e84f59a7c6d4be538a766cbc4770ac3f4ba61a"
+  },
+  "simulation.csv": {
+    "source": "extension/formal-v3-20261127/results/s_sensitivity.csv",
+    "sha256": "65f5ebac884ef78e78370e8d6f0b3d6635afc37d3f3cd4c43a5f3866d5346015"
+  },
+  "ranks.csv": {
+    "source": "extension/formal-v3-20261127/results/budget_ranks.csv",
+    "sha256": "ba212d5dce6569646c4b70783005337de40f288155ebda57d72dcceaeca1d8d7"
+  },
+  "risk.csv": {
+    "source": "followup-review/risk_per_draw.csv",
+    "sha256": "98f17c94ca08f230348081a06a4bb7773093e7bfe735ecf395d9b1ab74e49403"
+  },
+  "review.csv": {
+    "source": "followup-review/review_summary.csv",
+    "sha256": "8e69cd9309f90584012e6c5a48477e974dea99814d5aaf15d18799b425380a23"
+  },
+  "risk_summary.csv": {
+    "source": "followup-review/risk_summary.csv",
+    "sha256": "92316ada5dd0a5f6f946534b98d83fed9257971ff6e88b9a9bec6bf0281fd5d1"
+  },
+  "local_budget.csv": {
+    "source": "extension/formal-v3-20261127/results/b_coverage.csv",
+    "sha256": "e9a2365600b36c7120d84eca6879b0220c8a22ded3d319794a1f4c4fcbf916f5"
+  },
+  "transport.csv": {
+    "source": "extension/formal-v3-20261127/results/a_coverage.csv",
+    "sha256": "9f99a563f51f981d2c4bfe2785d37bd44f2b93fa7fd88ce4c51559947cc17a2f"
+  }
+}

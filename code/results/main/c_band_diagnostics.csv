@@ -1,0 +1,3 @@
+"contrast","seed","draws","valid_draws","invalid_fraction","radius","original_group_missing","quantile_type","gap_direction"
+"primary_128",271106,10000,10000,0,0.028237903713243,FALSE,7,"B-C"
+"secondary_128v256",271106,10000,10000,0,0.0282702114647631,FALSE,7,"C-B"

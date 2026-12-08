@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+code/replayed*/
+code/verification-run*/
+.DS_Store

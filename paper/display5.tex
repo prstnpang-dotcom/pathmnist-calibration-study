@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Original top-1 errors captured at identical review volumes.}\label{tab:review}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Method & Referred & Set rule & Confidence & Extra / 1,000 & W / T / L \\
+\midrule
+Local CP & 36.73 & 73.78 & 75.59 & -3.67 & 1 / 0 / 29 \\
+B: common & 54.59 & 66.74 & 91.79 & -50.68 & 0 / 0 / 30 \\
+C: group-adjusted & 41.31 & 72.35 & 78.18 & -11.79 & 12 / 0 / 18 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize Referred is the percentage of 5,744 patches sent to review. Set rule and confidence give the percentages of 1,162 original classifier errors sent to review. Extra / 1,000 is the set rule minus confidence in errors captured per 1,000 test patches. Wins, ties and losses (W / T / L) are paired across the 30 labeling draws. A random ranking captures, in expectation, the same percentage of errors as patches referred.\end{minipage}
+\end{table}

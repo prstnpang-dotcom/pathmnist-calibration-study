@@ -1,0 +1,5 @@
+"criterion","met"
+"empirical_coverage_at_least_90pct",TRUE
+"paired_coverage_lower_above_minus_1pp",TRUE
+"size_reduction_at_least_003",FALSE
+"paired_size_interval_below_zero",FALSE

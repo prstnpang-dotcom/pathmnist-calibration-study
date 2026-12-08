@@ -1,0 +1,11 @@
+"contrast","criterion","value","comparator","limit","met"
+"primary_128","C_coverage",0.913451717734448,">=",0.9,TRUE
+"primary_128","C_minus_B_coverage_lower",-0.0093954561281337,">",-0.01,TRUE
+"primary_128","C_minus_B_size_upper",-1.5178213498143,"<=",0.03,TRUE
+"primary_128","B_minus_C_gap_point",-0.00779267069747483,">=",0.02,FALSE
+"primary_128","B_minus_C_gap_lower",-0.0512575061093793,">",0,FALSE
+"secondary_128v256","C_coverage",0.913451717734448,">=",0.9,TRUE
+"secondary_128v256","C_minus_B_coverage_lower",-0.00562906220984215,">",-0.01,TRUE
+"secondary_128v256","C_minus_B_size_upper",-1.42279451021356,"<=",0.03,TRUE
+"secondary_128v256","B_coverage",0.914565923862581,">=",0.9,TRUE
+"secondary_128v256","C_minus_B_gap_upper",0.0502982764841385,"<=",0.02,FALSE

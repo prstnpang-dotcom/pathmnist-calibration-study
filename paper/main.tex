@@ -1,0 +1,56 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=24mm,right=24mm,top=22mm,bottom=24mm,headheight=13pt,headsep=7mm,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Cambria}
+\setsansfont{Calibri}
+\setmonofont[Scale=0.86]{Consolas}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array,graphicx,caption,float,longtable,etoolbox}
+\usepackage{xcolor,titlesec}
+\definecolor{ink}{HTML}{182932}
+\definecolor{accent}{HTML}{155F69}
+\definecolor{muted}{HTML}{47595F}
+\usepackage[unicode=true,colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,bookmarksnumbered=true,pdfdisplaydoctitle=true,pdftitle={Federated conformal prediction under cohort shift in colorectal histology},pdfsubject={PathMNIST replication, external validation, target calibration and offline review}]{hyperref}
+\urlstyle{same}
+\makeatletter
+\def\ps@study{\let\@mkboth\@gobbletwo\def\@oddhead{\small\sffamily\color{muted}STAT Project\hfill Federated conformal prediction in colorectal histology}\let\@evenhead\@oddhead\def\@oddfoot{\hfill\small\sffamily\thepage}\let\@evenfoot\@oddfoot}
+\makeatother
+\makeatletter\setlength{\@fptop}{0pt}\setlength{\@fpsep}{14pt}\setlength{\@fpbot}{0pt plus 1fil}\makeatother
+\pagestyle{study}
+\titleformat{\section}{\large\sffamily\bfseries\color{accent}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\normalsize\sffamily\bfseries\color{ink}}{\thesubsection}{.62em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus .5ex}{.8ex}
+\titlespacing*{\subsection}{0pt}{1.7ex plus .3ex}{.6ex}
+\newcommand{\studytitlesep}{\par\vspace{2.4mm}}
+\widowpenalty=10000
+\clubpenalty=10000
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{3}
+\setcounter{totalnumber}{6}
+\renewcommand{\topfraction}{.90}
+\renewcommand{\bottomfraction}{.82}
+\renewcommand{\textfraction}{.08}
+\renewcommand{\floatpagefraction}{.67}
+\setlength{\textfloatsep}{12pt plus 3pt minus 3pt}
+\setlength{\floatsep}{12pt plus 3pt minus 3pt}
+\renewcommand{\arraystretch}{1.15}
+\DeclareCaptionFont{studycap}{\sffamily\small\color{ink}}
+\captionsetup{font=studycap,labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=false,skip=5pt}
+\AtBeginEnvironment{thebibliography}{\small\setlength{\parskip}{2pt}}
+\renewenvironment{abstract}{\par\smallskip{\large\sffamily\bfseries\color{accent}Abstract}\par\nobreak\small}{\par\medskip}
+\begin{document}
+\thispagestyle{plain}
+{\small\sffamily\color{muted}STAT Project \hfill Research manuscript \enspace|\enspace Revised 8 December 2026}\par
+\vspace{3mm}
+{\fontsize{23}{26}\selectfont\bfseries Federated conformal prediction under\\
+cohort shift in colorectal histology\par}
+{\large\sffamily\color{muted}External validation, limited-label recalibration and offline review on PathMNIST\par}
+{\small\sffamily Bo Pang \enspace|\enspace UCL Statistics\par}\vspace{2mm}\noindent{\color{accent}\rule{\linewidth}{.8pt}}\par
+\input{body}
+\input{references}
+\clearpage
+\appendix
+\input{supplement}
+\end{document}

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Target calibration at a budget of 128 labels.}\label{tab:target}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Method & Overall & G1 & G2 & G3 & G4 & G5 & Gap & Size \\
+\midrule
+Local CP & 91.11 & 87.07 & 87.19 & 89.38 & 92.47 & 92.76 & 3.02 & 1.507 \\
+B: common & 91.86 & 87.90 & 89.13 & 92.49 & 87.75 & 94.12 & 3.26 & 4.688 \\
+Matched common & 91.97 & 88.57 & 89.96 & 93.35 & 88.11 & 93.87 & 3.13 & 4.439 \\
+Unpenalized & 92.02 & 92.64 & 91.78 & 91.82 & 91.84 & 91.91 & 4.18 & 3.216 \\
+C: group-adjusted & 91.35 & 91.03 & 90.88 & 92.07 & 90.14 & 91.76 & 4.04 & 3.072 \\
+Target-only & 90.75 & 89.60 & 89.15 & 91.02 & 90.67 & 91.25 & 4.72 & 2.338 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize Coverage is in percent. Gap is the mean within-draw worst-group shortfall in percentage points (pp); size is classes per patch. All methods share 5,744 test patches (G1--G5: 2,156, 1,750, 1,658, 1,667 and 3,097). Results average 30 draws. The matched common correction uses the same final calibration half as C.\end{minipage}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=.57\textheight,keepaspectratio]{figures/budget.pdf}
+\caption{Coverage, worst-group shortfall and set size across four target-label budgets. Points average the same 30 label draws at each budget. Full-budget methods use final calibration sizes 32, 64, 128 and 256, with ranks 30, 59, 117 and 232. Split-budget methods use sizes 16, 32, 64 and 128, with ranks 16, 30, 59 and 117.}\label{fig:budget}
+\end{figure}

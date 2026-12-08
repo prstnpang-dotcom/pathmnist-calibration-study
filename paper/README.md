@@ -7,7 +7,7 @@ Revised research manuscript, 8 December 2026. The study concerns source-to-targe
 From this directory, run twice:
 
 ```text
-xelatex -interaction=nonstopmode -halt-on-error -jobname=PathMNIST_Study main.tex
+xelatex -interaction=nonstopmode -halt-on-error -jobname=PathMNIST_Calibration_Shift main.tex
 ```
 
 The tested local build uses XeLaTeX (TeX Live 2025), Cambria, Calibri and Consolas. The PDF and figure files are supplied so that reading does not require a TeX installation. A clean operating-system installation has not been tested.

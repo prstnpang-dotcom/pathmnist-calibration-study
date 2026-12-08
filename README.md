@@ -2,7 +2,7 @@
 
 Research companion materials for Bo Pang's study of conformal calibration under cohort shift, limited target labels, and offline review on colorectal histology patches.
 
-**[Read the paper](paper/PathMNIST_Study.pdf)** · **[Run the analysis](code/README.md)** · **[Find the results](code/RESULTS_INDEX.md)** · **[Verification](code/VERIFICATION.md)**
+**[Read the paper](paper/PathMNIST_Calibration_Shift.pdf)** · **[Run the analysis](code/README.md)** · **[Find the results](code/RESULTS_INDEX.md)** · **[Verification](code/VERIFICATION.md)**
 
 ## Research question
 
